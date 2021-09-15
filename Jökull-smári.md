@@ -1,0 +1,1 @@
+![](file:///C:/Users/%C3%81sd%C3%ADs%20%C3%8Drena/Documents/Verkefni%20verksmi%C3%B0ja/j%C3%B6kull%20sm%C3%A1ri.jpg)
