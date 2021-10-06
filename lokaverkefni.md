@@ -1,0 +1,68 @@
+# Verksmiðja verkefni 5
+Jökull Smári Gestsson
+
+### 5.1 Mótorar og hreyfingar
+1. Hvernig er stýrimótor (e. servo motor) ólíkur hefðbundnum DC motor
+Stýrimótorar eru svipaðir og DC mótorar en eru bara með innbygð stjórnborð sem fær merki frá örstýrningus. Flestir servó mótorar hafa takmarkaðan snúning
+2. Hvernig er hægt að stjórna í hvora áttina DC motor snýst án kóða
+Það er hægt að stjórna í hvora áttina DC mótotinn snýst með því að snúa batterýið við eða skifta vírana við refsegglingum.
+
+5.2 Servo mótors
+1. Settu upp og keyrðu sweep kóðann á brauðbretti. 
+https://lastminuteengineers.com/servo-motor-arduino-tutorial/#arduino-code-sweep
+Búðu til youtube channel sem heitir Jölli tæknó snillinn.
+2. Settu upp og keyrðu Knob kóðann á brauðbretti.
+https://lastminuteengineers.com/servo-motor-arduino-tutorial/#controlling-servo-with-a-potentiometer
+
+5.3 Rafþéttar (e. capasitor)
+1. Hver er munurinn á rafhlöðu og rafþétti?
+Rafhlaða: getur skilað miklu meiri orku í lengri tæima en rafþétti
+Rafþéttir: er með miklu minni geymslu en rafhlaða en getur samt losað meiri orku hraðar en raflaða (ef þig vantar mikkla orku hratt)
+2. Hver er munurinn á Nonpolarized (NPD) og polarized (PD) þéttum?
+Polarized (PD): er með jákvæða leiðslu(lead) sem þarf að tengja við rafmagn og neikvæða leiðslu(lead) sem þarf að tengjast ground
+Nonpolarized (NPD): geta verið tengdir á hvaða hátt sem er
+
+
+3.Afhverju er heppilegt að nota rafþéttir með mótor?
+?
+
+5.4 skrefamótorar (e. stepper motors)
+
+
+
+Force*s (vegalengd)
+
+5.4
+
+
+5.5 
+Stall current (amp): magn af straum sem mótor dregur þegar hann stöðvast
+Free current (amp): magn straumsins þegar mótor dregur þegar hann er án álags
+
+5.6 
+Brushed DC Motor 6V, 11500 rpm
+https://www.robotshop.com/en/brushed-dc-motor-6v-11500rpm.html
+
+•	Á hvaða spennusviði vinnur hann? 3 – 12V
+•	Hver er hámarkssnúnungshraði RPM (m.v 6V)? 11,500rpm
+•	Hver er lausagangs straumur (free run current) við 6V? 70 mA
+•	Hver er hámarksstraumur (stall current) við 6V? 800 mA
+•	Hver er þvermál öxuls? 2 mm
+
+5.7 
+Torque= er snúningskraftur. 
+T.d ef torque er að snúa einhvern hlut mun hluturinn búa til kraft við brún hans.
+
+5.8
+Útreikningur: 0,049???????
+
+5.9
+Lóði:
+
+
+
+5.11 
+Svar: Línuritið sýnir okkur að straumur og torque eru í réttu hluttfalli
+Meiri torque þýðir meiri straumdráttur en straumur og snúningshraði er öfugur.
+Því hraðar sem mótorinn snýst, því minni staumur dregur hann.
+
