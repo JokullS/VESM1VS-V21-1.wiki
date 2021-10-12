@@ -21,24 +21,13 @@ Rafþéttir: er með miklu minni geymslu en rafhlaða en getur samt losað meiri
 2. Hver er munurinn á Nonpolarized (NPD) og polarized (PD) þéttum?
 Polarized (PD): er með jákvæða leiðslu(lead) sem þarf að tengja við rafmagn og neikvæða leiðslu(lead) sem þarf að tengjast ground
 Nonpolarized (NPD): geta verið tengdir á hvaða hátt sem er
-
-
 3.Afhverju er heppilegt að nota rafþéttir með mótor?
 ?
-
 5.4 skrefamótorar (e. stepper motors)
-
-
-
 Force*s (vegalengd)
-
-5.4
-
-
 5.5 
 Stall current (amp): magn af straum sem mótor dregur þegar hann stöðvast
 Free current (amp): magn straumsins þegar mótor dregur þegar hann er án álags
-
 5.6 
 Brushed DC Motor 6V, 11500 rpm
 https://www.robotshop.com/en/brushed-dc-motor-6v-11500rpm.html
@@ -52,15 +41,11 @@ https://www.robotshop.com/en/brushed-dc-motor-6v-11500rpm.html
 5.7 
 Torque= er snúningskraftur. 
 T.d ef torque er að snúa einhvern hlut mun hluturinn búa til kraft við brún hans.
-
 5.8
 Útreikningur: 0,049???????
-
 5.9
 Lóði:
-
-
-
+5.10
 5.11 
 Svar: Línuritið sýnir okkur að straumur og torque eru í réttu hluttfalli
 Meiri torque þýðir meiri straumdráttur en straumur og snúningshraði er öfugur.
