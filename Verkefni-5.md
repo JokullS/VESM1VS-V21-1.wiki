@@ -7,14 +7,14 @@ Stýrimótorar eru svipaðir og DC mótorar en eru bara með innbygð stjórnbor
 2. Hvernig er hægt að stjórna í hvora áttina DC motor snýst án kóða
 Það er hægt að stjórna í hvora áttina DC mótotinn snýst með því að snúa batterýið við eða skifta vírana við refsegglingum.
 
-5.2 Servo mótors
+### 5.2 Servo mótors
 1. Settu upp og keyrðu sweep kóðann á brauðbretti. 
 https://lastminuteengineers.com/servo-motor-arduino-tutorial/#arduino-code-sweep
 Búðu til youtube channel sem heitir Jölli tæknó snillinn.
 2. Settu upp og keyrðu Knob kóðann á brauðbretti.
 https://lastminuteengineers.com/servo-motor-arduino-tutorial/#controlling-servo-with-a-potentiometer
 
-5.3 Rafþéttar (e. capasitor)
+### 5.3 Rafþéttar (e. capasitor)
 1. Hver er munurinn á rafhlöðu og rafþétti?
 Rafhlaða: getur skilað miklu meiri orku í lengri tæima en rafþétti
 Rafþéttir: er með miklu minni geymslu en rafhlaða en getur samt losað meiri orku hraðar en raflaða (ef þig vantar mikkla orku hratt)
@@ -23,12 +23,12 @@ Polarized (PD): er með jákvæða leiðslu(lead) sem þarf að tengja við rafm
 Nonpolarized (NPD): geta verið tengdir á hvaða hátt sem er
 3.Afhverju er heppilegt að nota rafþéttir með mótor?
 ?
-5.4 skrefamótorar (e. stepper motors)
+### 5.4 skrefamótorar (e. stepper motors)
 Force*s (vegalengd)
-5.5 
+### 5.5 
 Stall current (amp): magn af straum sem mótor dregur þegar hann stöðvast
 Free current (amp): magn straumsins þegar mótor dregur þegar hann er án álags
-5.6 
+### 5.6 
 Brushed DC Motor 6V, 11500 rpm
 https://www.robotshop.com/en/brushed-dc-motor-6v-11500rpm.html
 
@@ -38,18 +38,18 @@ https://www.robotshop.com/en/brushed-dc-motor-6v-11500rpm.html
 •	Hver er hámarksstraumur (stall current) við 6V? 800 mA
 •	Hver er þvermál öxuls? 2 mm
 
-5.7 
+### 5.7 
 Torque= er snúningskraftur. 
 T.d ef torque er að snúa einhvern hlut mun hluturinn búa til kraft við brún hans.
-5.8
+### 5.8
 Svar = 0.5 * 9.5 = 4.75
-5.9
+### 5.9
 Svar = 3 línur * 5kg = 15kg
-5.10 
+### 5.10 
 Svar =
 Svar =
-5.11 
+### 5.11 
 Svar: Línuritið sýnir okkur að straumur og torque eru í réttu hluttfalli
 Meiri torque þýðir meiri straumdráttur en straumur og snúningshraði er öfugur.
-Því hraðar sem mótorinn snýst, því minni staumur dregur hann.
+Því hraðar sem mótorinn snýst, því minni er staumurinn.
 
