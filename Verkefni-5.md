@@ -48,7 +48,7 @@ Svar = 0.5 * 9.5 = 4.75
 Svar = 3 línur * 5kg = 15kg
 ### 5.10 
 Svar = 1 * 9.0 = 9
-Svar = 1000 / 4 = 250
+Svar = 1000 / 4 tannhjól = 250
 ### 5.11 
 Svar: Línuritið sýnir okkur að straumur og torque eru í réttu hluttfalli
 Meiri torque þýðir meiri straumdráttur en straumur og snúningshraði er öfugur.
