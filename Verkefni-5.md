@@ -42,10 +42,12 @@ https://www.robotshop.com/en/brushed-dc-motor-6v-11500rpm.html
 Torque= er snúningskraftur. 
 T.d ef torque er að snúa einhvern hlut mun hluturinn búa til kraft við brún hans.
 5.8
-Útreikningur: 0,049???????
+Svar = 0.5 * 9.5 = 4.75
 5.9
-Lóði:
-5.10
+Svar = 3 línur * 5kg = 15kg
+5.10 
+Svar =
+Svar =
 5.11 
 Svar: Línuritið sýnir okkur að straumur og torque eru í réttu hluttfalli
 Meiri torque þýðir meiri straumdráttur en straumur og snúningshraði er öfugur.
