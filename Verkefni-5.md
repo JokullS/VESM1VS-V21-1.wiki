@@ -9,7 +9,7 @@ Stýrimótorar eru svipaðir og DC mótorar en eru bara með innbygð stjórnbor
 
 ### 5.2 Servo mótors
 1. Settu upp og keyrðu sweep kóðann á brauðbretti. 
-[video].....(https://github.com/JokullS/VESM1VS-V21-1/blob/e82ef334424cb31a44e4a15a212fa79cd2c24f72/IMG-5544.MOV)
+[video](https://github.com/JokullS/VESM1VS-V21-1/blob/e82ef334424cb31a44e4a15a212fa79cd2c24f72/IMG-5544.MOV)
 https://lastminuteengineers.com/servo-motor-arduino-tutorial/#arduino-code-sweep
 Búðu til youtube channel sem heitir Jölli tæknó snillinn.
 2. Settu upp og keyrðu Knob kóðann á brauðbretti.
