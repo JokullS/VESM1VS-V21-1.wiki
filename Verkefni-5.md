@@ -12,7 +12,8 @@ Stýrimótorar eru svipaðir og DC mótorar en eru bara með innbygð stjórnbor
 https://lastminuteengineers.com/servo-motor-arduino-tutorial/#arduino-code-sweep
 Búðu til youtube channel sem heitir Jölli tæknó snillinn.
 2. Settu upp og keyrðu Knob kóðann á brauðbretti.
-https://lastminuteengineers.com/servo-motor-arduino-tutorial/#controlling-servo-with-a-potentiometer
+https://lastminuteengineers.com/servo-motor-arduino-tutorial/#controlling-servo-with-a-potentiometerg g
+Ég reyndi að gera þetta án þess að nota batterí, en arduinoið mitt hittnaði alveg svakalega mikið af því. þannig ég þori eginlega ekki að reyna aftur. :(
 
 ### 5.3 Rafþéttar (e. capasitor)
 1. Hver er munurinn á rafhlöðu og rafþétti?
