@@ -25,6 +25,7 @@ Nonpolarized (NPD): geta verið tengdir á hvaða hátt sem er
 ?
 ### 5.4 skrefamótorar (e. stepper motors)
 Force*s (vegalengd)
+Er ekki með tölvukubbin sem vantar í þessu.
 ### 5.5 
 Stall current (amp): magn af straum sem mótor dregur þegar hann stöðvast
 Free current (amp): magn straumsins þegar mótor dregur þegar hann er án álags
@@ -46,7 +47,7 @@ Svar = 0.5 * 9.5 = 4.75
 ### 5.9
 Svar = 3 línur * 5kg = 15kg
 ### 5.10 
-Svar =
+Svar = 
 Svar =
 ### 5.11 
 Svar: Línuritið sýnir okkur að straumur og torque eru í réttu hluttfalli
